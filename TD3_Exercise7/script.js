@@ -1,6 +1,6 @@
 
-// TD 3 - Exercise 7
-// Question 2 - jQuery
+// Exercise 7
+// Question 2
 // Implemented by: Mehdi assoula
 
 $(document).ready(function() {

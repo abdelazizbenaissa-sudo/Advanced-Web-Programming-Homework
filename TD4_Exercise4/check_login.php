@@ -1,6 +1,6 @@
 <?php
 
-// TD 4 - Exercise 4
+// Exercise 4
 // Implemented by: Benaissa Abdelaziz
 
 //Q01

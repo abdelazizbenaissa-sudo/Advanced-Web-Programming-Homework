@@ -1,6 +1,6 @@
 <?php
 
-// TD 3 - Exercise 7
+// Exercise 7
 
 // Question 1: Describe the use case and explain what it brings to the user.
 // Implemented by: ALLAOUA Mohammed

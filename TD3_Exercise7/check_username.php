@@ -12,8 +12,8 @@
 // This improves the user experience and saves time.
 
 
-// Question 2 - PHP
-// Implemented by: Mehdi ALLAOUA Mohammed
+// Question 2 
+// Implemented by: ALLAOUA Mohammed
 
 $conn = new mysqli("localhost", "root", "", "attendance");
 
